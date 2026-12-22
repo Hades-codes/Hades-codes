@@ -3,18 +3,11 @@
 
 # HADES
 
-### Software Developer | AI · Backend · Full-Stack
+### Developer | AI & Full-Stack Development
 
-Building practical software, exploring intelligent systems, and engineering solutions through continuous experimentation.
+Building, learning, and experimenting with software, backend systems, and AI.
 
-<p>
-  <img src="https://img.shields.io/badge/PYTHON-8b5cf6?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/REACT-61DAFB?style=flat-square&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/NODE.JS-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-</p>
-
-[GitHub](https://github.com/Hades-codes) · [Repositories](https://github.com/Hades-codes?tab=repositories)
+[![GitHub](https://img.shields.io/badge/GitHub-Hades--codes-181717?style=for-the-badge&logo=github)](https://github.com/Hades-codes)
 
 </div>
 
@@ -22,11 +15,12 @@ Building practical software, exploring intelligent systems, and engineering solu
 
 ## About Me
 
-I'm a developer interested in building software and understanding the engineering behind it.
+I'm a developer interested in building practical software and exploring how modern technologies work.
 
-My primary areas of interest include artificial intelligence, backend development, full-stack applications, and machine learning.
-
-I enjoy experimenting with technologies, developing projects from scratch, and continuously improving my engineering skills.
+- Interested in AI, machine learning, and full-stack development.
+- Exploring backend architecture and API development.
+- Building projects to strengthen my development skills.
+- Continuously learning and experimenting with new technologies.
 
 ---
 
@@ -35,52 +29,42 @@ I enjoy experimenting with technologies, developing projects from scratch, and c
 ### Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js,ts,java,c,cpp" />
+  <img src="https://skillicons.dev/icons?i=python,js,ts,java,c,cpp&theme=dark" />
 </p>
 
 ### Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,html,css" />
+  <img src="https://skillicons.dev/icons?i=react,html,css&theme=dark" />
 </p>
 
 ### Backend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,flask,fastapi" />
+  <img src="https://skillicons.dev/icons?i=nodejs,flask,fastapi&theme=dark" />
 </p>
 
 ### Databases
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" />
 </p>
 
 ### Tools & Platforms
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
 </p>
 
 ---
 
 ## Projects
 
-<p align="center">
-  <sub>PUBLIC REPOSITORIES · AUTOMATICALLY SYNCHRONIZED</sub>
-</p>
+_Public repositories · Automatically synchronized_
 
 <!-- PROJECTS:START -->
 
-**5 public project(s) detected.**
-
-| PROJECT | DESCRIPTION | LANGUAGE | STARS |
-|:--|:--|:--|--:|
-| [portfolio](https://github.com/Hades-codes/portfolio) | No description added yet. | TypeScript | 0 |
-| [Some-3d-Thing](https://github.com/Hades-codes/Some-3d-Thing) | just a idea | TypeScript | 0 |
-| [Stack-_Inspector](https://github.com/Hades-codes/Stack-_Inspector) | PROJECT FOR CLINWARE | TypeScript | 0 |
-| [Job-Application-Tracker.](https://github.com/Hades-codes/Job-Application-Tracker.) | Job seekers apply to multiple companies but often lose track of application status, interview dates, company details and follow-ups. | JavaScript | 0 |
-| [Interruption-Recovery-from-scratch](https://github.com/Hades-codes/Interruption-Recovery-from-scratch) | No description added yet. | Python | 0 |
+_Project list will be generated automatically when the workflow runs._
 
 <!-- PROJECTS:END -->
 
@@ -92,49 +76,58 @@ I enjoy experimenting with technologies, developing projects from scratch, and c
 - Machine Learning
 - Full-Stack Development
 - Backend Engineering
-- Real-Time Applications
+- API Development
 - Software Architecture
 
 ---
 
 ## GitHub Activity
 
-<p align="center">
-  <img
-    src="https://github-stats-extended.vercel.app/api?username=Hades-codes&show_icons=true&hide_border=true&bg_color=0d1117&title_color=8b5cf6&icon_color=22d3ee&text_color=c9d1d9"
-    height="165"
-    alt="GitHub statistics"
-  />
-  <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Hades-codes&layout=compact&hide_border=true&bg_color=0d1117&title_color=8b5cf6&text_color=c9d1d9"
-    height="165"
-    alt="Most used programming languages"
-  />
-</p>
+<div align="center">
 
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=Hades-codes&theme=dark&hide_border=true&background=0D1117&ring=8B5CF6&fire=22D3EE&currStreakLabel=8B5CF6"
-    width="85%"
-    alt="GitHub contribution streak"
-  />
-</p>
+<img
+  src="https://github-stats-extended.vercel.app/api?username=Hades-codes&show_icons=true&theme=github_dark&hide_border=true"
+  height="165"
+  alt="GitHub statistics"
+/>
+
+<img
+  src="https://streak-stats.demolab.com?user=Hades-codes&theme=github-dark-blue&hide_border=true"
+  height="165"
+  alt="GitHub contribution streak"
+/>
+
+</div>
+
+---
+
+## Contribution Graph
+
+<div align="center">
+
+<img
+  src="https://raw.githubusercontent.com/Hades-codes/Hades-codes/output/github-snake-dark.gif"
+  alt="GitHub contribution snake"
+  width="100%"
+/>
+
+</div>
 
 ---
 
 ## Currently Exploring
 
-- Building intelligent applications with AI.
-- Improving backend architecture and API design.
-- Exploring machine learning workflows.
-- Developing reliable asynchronous systems.
+- Building more complete applications.
+- Improving backend development skills.
+- Exploring practical AI and machine learning applications.
+- Writing cleaner, maintainable code.
 
 ---
 
 <div align="center">
 
-### HADES
+### Keep building. Keep learning.
 
-<sub>BUILDING · LEARNING · ITERATING</sub>
+*HADES · Code with purpose.*
 
 </div>
