@@ -215,6 +215,8 @@ def main() -> int:
             if count:
                 print(f"Excluded ({reason}): {count}")
         print(f"Repositories included: {len(projects)}")
+        for project in projects:
+            print(f"Included repository: {project['name']}")
         project_section = render_projects(projects)
 
         if args.dry_run:
