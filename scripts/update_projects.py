@@ -175,7 +175,7 @@ def update_readme(readme_path: Path, project_section: str) -> bool:
         readme_path.write_text(updated, encoding="utf-8")
     except OSError as error:
         raise ValueError(f"Could not write {readme_path}: {error}") from error
-    print(f"README project section updated: {readme_path}")
+    print("README project section updated.")
     return True
 
 
@@ -205,7 +205,7 @@ def parse_args() -> argparse.Namespace:
 def main() -> int:
     args = parse_args()
     profile_repo = args.profile_repo or args.username
-    print(f"Fetching public repositories for {args.username}...")
+    print(f"Fetching repositories for {args.username}...")
 
     try:
         repositories = fetch_repositories(args.username, os.getenv("GITHUB_TOKEN"))
@@ -214,7 +214,7 @@ def main() -> int:
         for reason, count in excluded.items():
             if count:
                 print(f"Excluded ({reason}): {count}")
-        print(f"Projects included: {len(projects)}")
+        print(f"Repositories included: {len(projects)}")
         project_section = render_projects(projects)
 
         if args.dry_run:
@@ -223,8 +223,9 @@ def main() -> int:
             print("--- end generated project section ---")
             return 0
 
+        print("Updating README...")
         update_readme(args.readme, project_section)
-        print("Project portfolio refresh completed successfully.")
+        print("Project archive refresh completed.")
         return 0
     except (GitHubAPIError, ValueError) as error:
         print(f"Project portfolio refresh failed: {error}", file=sys.stderr)
