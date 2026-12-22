@@ -25,7 +25,7 @@
 
 ---
 
-## `01 / ABOUT THE BUILDER`
+ABOUT THE BUILDER`
 
 I'm a developer interested in building useful, responsive software, with a current focus on AI-powered experiences and real-time interaction.
 
@@ -35,7 +35,7 @@ This profile is my workshop: projects, experiments, and lessons from the build p
 
 ---
 
-## `02 / FEATURED BUILD — INTERRUPTAI`
+FEATURED BUILD — INTERRUPTAI
 
 <p align="center">
   <img src="./assets/interruptai-wave.gif" alt="Animated audio waveform for InterruptAI" width="100%" />
@@ -60,7 +60,7 @@ A voice agent built to handle **barge-in**, cancel outdated in-flight work, and 
 
 ---
 
-## `03 / LIVE DEVELOPER STATISTICS`
+LIVE DEVELOPER STATISTICS
 
 <p align="center">
   <sub>REAL-TIME TELEMETRY • DEVELOPMENT ACTIVITY • SYSTEM METRICS</sub>
@@ -93,7 +93,7 @@ A voice agent built to handle **barge-in**, cancel outdated in-flight work, and 
 
 ---
 
-## `04 / CONTRIBUTION MATRIX`
+CONTRIBUTION MATRIX
 
 <p align="center">
   <img
@@ -109,7 +109,7 @@ A voice agent built to handle **barge-in**, cancel outdated in-flight work, and 
 
 ---
 
-## `05 / TECHNICAL ARSENAL`
+TECHNICAL ARSENAL
 
 <p align="center">
   <img
@@ -127,7 +127,7 @@ A voice agent built to handle **barge-in**, cancel outdated in-flight work, and 
 
 ---
 
-## `06 / CURRENTLY IN THE LAB`
+CURRENTLY IN THE LAB
 
 - Exploring AI-powered applications and intelligent systems.
 - Building responsive full-stack applications.
@@ -137,7 +137,7 @@ A voice agent built to handle **barge-in**, cancel outdated in-flight work, and 
 
 ---
 
-## `07 / BUILD PHILOSOPHY`
+BUILD PHILOSOPHY
 
 <p align="center">
   <b>Understand the problem.</b><br/>
