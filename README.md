@@ -43,7 +43,15 @@ This profile is my workshop: projects, experiments, and lessons from the build p
 
 <!-- PROJECTS:START -->
 
-_Project list will be generated automatically when the workflow runs._
+**5 public project(s) detected.**
+
+| PROJECT | DESCRIPTION | LANGUAGE | STARS |
+|:--|:--|:--|--:|
+| [Job-Application-Tracker.](https://github.com/Hades-codes/Job-Application-Tracker.) | Job seekers apply to multiple companies but often lose track of application status, interview dates, company details and follow-ups. | JavaScript | ⭐ 0 |
+| [portfolio](https://github.com/Hades-codes/portfolio) | No description added yet. | TypeScript | ⭐ 0 |
+| [Some-3d-Thing](https://github.com/Hades-codes/Some-3d-Thing) | just a idea | TypeScript | ⭐ 0 |
+| [Stack-_Inspector](https://github.com/Hades-codes/Stack-_Inspector) | PROJECT FOR CLINWARE | TypeScript | ⭐ 0 |
+| [Interruption-Recovery-from-scratch](https://github.com/Hades-codes/Interruption-Recovery-from-scratch) | No description added yet. | Python | ⭐ 0 |
 
 <!-- PROJECTS:END -->
 
