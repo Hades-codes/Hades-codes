@@ -1,10 +1,10 @@
 
 <p align="center">
-  <img src="./assets/hades-banner.gif" alt="HADES Systems Forge — animated cosmic banner" width="100%" />
+  <img src="./assets/hades-banner.gif" alt="HADES Systems Forge" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/boot-sequence.gif" alt="HADES boot sequence animation" width="82%" />
+  <img src="./assets/boot-sequence.gif" alt="HADES boot sequence" width="82%" />
 </p>
 
 <h1 align="center">HADES <code>// SYSTEMS FORGE</code></h1>
@@ -19,13 +19,13 @@
     <img src="https://img.shields.io/badge/GitHub-Hades--codes-15132b?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
   </a>
   <a href="https://github.com/Hades-codes/Interruption-Recovery-from-scratch">
-    <img src="https://img.shields.io/badge/FLAGSHIP-InterruptAI-7545c8?style=for-the-badge&logo=github&logoColor=white" alt="InterruptAI repository" />
+    <img src="https://img.shields.io/badge/FLAGSHIP-InterruptAI-7545c8?style=for-the-badge&logo=github&logoColor=white" alt="InterruptAI" />
   </a>
 </p>
 
 ---
 
-ABOUT THE BUILDER`
+## `01 / ABOUT THE BUILDER`
 
 I'm a developer interested in building useful, responsive software, with a current focus on AI-powered experiences and real-time interaction.
 
@@ -35,10 +35,28 @@ This profile is my workshop: projects, experiments, and lessons from the build p
 
 ---
 
-FEATURED BUILD — INTERRUPTAI
+## `02 / PROJECT ARCHIVE`
 
 <p align="center">
-  <img src="./assets/interruptai-wave.gif" alt="Animated audio waveform for InterruptAI" width="100%" />
+  <sub>ALL PUBLIC PROJECTS • AUTOMATICALLY SYNCHRONIZED FROM GITHUB</sub>
+</p>
+
+<!-- PROJECTS:START -->
+
+_Project list will be generated automatically when the workflow runs._
+
+<!-- PROJECTS:END -->
+
+<p align="center">
+  <sub>NEW REPOSITORIES ARE DETECTED AUTOMATICALLY. DELETED REPOSITORIES DISAPPEAR ON THE NEXT REFRESH.</sub>
+</p>
+
+---
+
+## `03 / FEATURED BUILD — INTERRUPTAI`
+
+<p align="center">
+  <img src="./assets/interruptai-wave.gif" alt="InterruptAI audio waveform" width="100%" />
 </p>
 
 ### 🎙️ InterruptAI — Real-time voice AI with interruption recovery
@@ -60,22 +78,22 @@ A voice agent built to handle **barge-in**, cancel outdated in-flight work, and 
 
 ---
 
-LIVE DEVELOPER STATISTICS
+## `04 / LIVE DEVELOPER STATISTICS`
 
 <p align="center">
-  <sub>REAL-TIME TELEMETRY • DEVELOPMENT ACTIVITY • SYSTEM METRICS</sub>
+  <sub>DEVELOPMENT ACTIVITY • REPOSITORY METRICS • CONTRIBUTION STREAK</sub>
 </p>
 
 <p align="center">
   <img
     src="https://github-stats-extended.vercel.app/api?username=Hades-codes&show_icons=true&hide_border=true&bg_color=0d1117&title_color=8b5cf6&icon_color=22d3ee&text_color=c9d1d9"
     height="180"
-    alt="HADES GitHub statistics"
+    alt="GitHub statistics"
   />
   <img
     src="https://github-stats-extended.vercel.app/api/top-langs/?username=Hades-codes&layout=compact&hide_border=true&bg_color=0d1117&title_color=8b5cf6&text_color=c9d1d9"
     height="180"
-    alt="Most used programming languages"
+    alt="Top programming languages"
   />
 </p>
 
@@ -87,21 +105,9 @@ LIVE DEVELOPER STATISTICS
   />
 </p>
 
-<p align="center">
-  <sub>EVERY REPOSITORY IS A NEW EXPERIMENT. EVERY CONTRIBUTION MOVES THE SYSTEM FORWARD.</sub>
-</p>
-
 ---
 
-<!-- PROJECTS:START -->
-
-## `PROJECTS / SELECTED BUILDS`
-
-_Run `python scripts/update_projects.py` to populate this section from GitHub._
-
-<!-- PROJECTS:END -->
-
-CONTRIBUTION MATRIX
+## `05 / CONTRIBUTION MATRIX`
 
 <p align="center">
   <img
@@ -117,7 +123,7 @@ CONTRIBUTION MATRIX
 
 ---
 
-TECHNICAL ARSENAL
+## `06 / TECHNICAL ARSENAL`
 
 <p align="center">
   <img
@@ -135,7 +141,7 @@ TECHNICAL ARSENAL
 
 ---
 
-CURRENTLY IN THE LAB
+## `07 / CURRENTLY IN THE LAB`
 
 - Exploring AI-powered applications and intelligent systems.
 - Building responsive full-stack applications.
@@ -145,7 +151,7 @@ CURRENTLY IN THE LAB
 
 ---
 
-BUILD PHILOSOPHY
+## `08 / BUILD PHILOSOPHY`
 
 <p align="center">
   <b>Understand the problem.</b><br/>
