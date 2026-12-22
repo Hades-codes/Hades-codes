@@ -60,7 +60,40 @@ A voice agent built to handle **barge-in**, cancel outdated in-flight work, and 
 
 ---
 
-## `03 / CONTRIBUTION MATRIX`
+## `03 / LIVE DEVELOPER STATISTICS`
+
+<p align="center">
+  <sub>REAL-TIME TELEMETRY • DEVELOPMENT ACTIVITY • SYSTEM METRICS</sub>
+</p>
+
+<p align="center">
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=Hades-codes&show_icons=true&hide_border=true&bg_color=0d1117&title_color=8b5cf6&icon_color=22d3ee&text_color=c9d1d9"
+    height="180"
+    alt="HADES GitHub statistics"
+  />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Hades-codes&layout=compact&hide_border=true&bg_color=0d1117&title_color=8b5cf6&text_color=c9d1d9"
+    height="180"
+    alt="Most used programming languages"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=Hades-codes&theme=dark&hide_border=true&background=0D1117&ring=8B5CF6&fire=22D3EE&currStreakLabel=8B5CF6"
+    width="90%"
+    alt="GitHub contribution streak"
+  />
+</p>
+
+<p align="center">
+  <sub>EVERY REPOSITORY IS A NEW EXPERIMENT. EVERY CONTRIBUTION MOVES THE SYSTEM FORWARD.</sub>
+</p>
+
+---
+
+## `04 / CONTRIBUTION MATRIX`
 
 <p align="center">
   <img
@@ -76,22 +109,25 @@ A voice agent built to handle **barge-in**, cancel outdated in-flight work, and 
 
 ---
 
-## `04 / TECHNICAL ARSENAL`
+## `05 / TECHNICAL ARSENAL`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,react,nodejs,html,css,flask,fastapi,java,cpp,mongodb,mysql,git,github&theme=dark" alt="Technologies and tools" />
+  <img
+    src="https://skillicons.dev/icons?i=python,js,ts,react,nodejs,html,css,flask,fastapi,java,cpp,mongodb,mysql,git,github&theme=dark"
+    alt="Technologies and tools"
+  />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AI-Exploring-7545c8?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Machine_Learning-Learning-2563eb?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Backend-Development-0891b2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Full_Stack-Building-7c3aed?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI-Exploring-7545c8?style=for-the-badge" alt="AI" />
+  <img src="https://img.shields.io/badge/Machine_Learning-Learning-2563eb?style=for-the-badge" alt="Machine Learning" />
+  <img src="https://img.shields.io/badge/Backend-Development-0891b2?style=for-the-badge" alt="Backend development" />
+  <img src="https://img.shields.io/badge/Full_Stack-Building-7c3aed?style=for-the-badge" alt="Full stack" />
 </p>
 
 ---
 
-## `05 / CURRENTLY IN THE LAB`
+## `06 / CURRENTLY IN THE LAB`
 
 - Exploring AI-powered applications and intelligent systems.
 - Building responsive full-stack applications.
@@ -101,7 +137,7 @@ A voice agent built to handle **barge-in**, cancel outdated in-flight work, and 
 
 ---
 
-## `06 / BUILD PHILOSOPHY`
+## `07 / BUILD PHILOSOPHY`
 
 <p align="center">
   <b>Understand the problem.</b><br/>
