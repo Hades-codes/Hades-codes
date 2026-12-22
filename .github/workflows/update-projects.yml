@@ -14,12 +14,23 @@ permissions:
 jobs:
   update-projects:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
 
     steps:
       - name: Checkout profile repository
         uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
 
       - name: Update project portfolio
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: Hades-codes
         run: python scripts/update_projects.py
 
       - name: Commit updated README
@@ -33,5 +44,5 @@ jobs:
             echo "No project changes to publish."
           else
             git commit -m "Update automatic project portfolio"
-            git push
+            git push origin HEAD:main
           fi
