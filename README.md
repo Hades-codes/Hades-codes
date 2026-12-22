@@ -84,6 +84,14 @@ A voice agent built to handle **barge-in**, cancel outdated in-flight work, and 
   <img src="https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
 </p>
 
+<!-- PROJECTS:START -->
+
+## `PROJECTS / SELECTED BUILDS`
+
+_Run `python scripts/update_projects.py` to populate this section from GitHub._
+
+<!-- PROJECTS:END -->
+
 ## `04 / CURRENTLY IN THE LAB`
 
 <p align="right">
